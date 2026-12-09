@@ -5,3 +5,4 @@ pyarrow
 matplotlib
 scipy
 pytest
+scikit-learn

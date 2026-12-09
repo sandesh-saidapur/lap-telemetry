@@ -1,0 +1,65 @@
+{
+  "fixed_params": {
+    "CdA": 1.0,
+    "ClA": 4.0
+  },
+  "folds": {
+    "2023_Monza_R": {
+      "train_races": [
+        "2023_Bahrain_R",
+        "2024_Silverstone_R",
+        "2024_Suzuka_R"
+      ],
+      "mu": 2.1052740653796103,
+      "P_kw": 300.0,
+      "train_rmse_field_s": 1.779799395966907,
+      "sim_pace_held_out_s": 88.79278238354495,
+      "field_median_held_out_s": 86.962,
+      "field_err_s": 1.8307823835449426
+    },
+    "2023_Bahrain_R": {
+      "train_races": [
+        "2023_Monza_R",
+        "2024_Silverstone_R",
+        "2024_Suzuka_R"
+      ],
+      "mu": 2.0007486265773626,
+      "P_kw": 345.6665920135191,
+      "train_rmse_field_s": 0.08937061099070144,
+      "sim_pace_held_out_s": 93.90512018943033,
+      "field_median_held_out_s": 98.1285,
+      "field_err_s": -4.223379810569668
+    },
+    "2024_Silverstone_R": {
+      "train_races": [
+        "2023_Monza_R",
+        "2023_Bahrain_R",
+        "2024_Suzuka_R"
+      ],
+      "mu": 2.1094886256435785,
+      "P_kw": 300.0000149301814,
+      "train_rmse_field_s": 1.876511135648288,
+      "sim_pace_held_out_s": 93.447553075513,
+      "field_median_held_out_s": 91.989,
+      "field_err_s": 1.4585530755129952
+    },
+    "2024_Suzuka_R": {
+      "train_races": [
+        "2023_Monza_R",
+        "2023_Bahrain_R",
+        "2024_Silverstone_R"
+      ],
+      "mu": 1.716783285716177,
+      "P_kw": 393.0073850303179,
+      "train_rmse_field_s": 1.7964272712810216,
+      "sim_pace_held_out_s": 100.97426467955023,
+      "field_median_held_out_s": 97.329,
+      "field_err_s": 3.6452646795502375
+    }
+  },
+  "n_predictions": 40,
+  "rmse_sim_s": 3.088645415581475,
+  "rmse_baseline_s": 6.046253304963143,
+  "mean_err_sim_s": 0.7226459484176665,
+  "rmse_field_s": 3.0250633389356865
+}

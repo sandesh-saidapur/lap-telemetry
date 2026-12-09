@@ -23,7 +23,9 @@ def resample_lap(tel: pd.DataFrame, step_m: float = 5.0) -> pd.DataFrame:
     if missing:
         raise KeyError(f"telemetry is missing columns: {sorted(missing)}")
 
-    df = tel[["Distance", "Time", *CHANNELS]].dropna(subset=["Distance", "Time"]).copy()
+    # Track position is optional: needed for curvature, but not for speed-only work.
+    position = [c for c in ("X", "Y") if c in tel.columns]
+    df = tel[["Distance", "Time", *CHANNELS, *position]].dropna(subset=["Distance", "Time"]).copy()
     d = df["Distance"].to_numpy(float)
     t = df["Time"].dt.total_seconds().to_numpy(float)
 
@@ -51,4 +53,6 @@ def resample_lap(tel: pd.DataFrame, step_m: float = 5.0) -> pd.DataFrame:
             "gear": np.round(interp(sub["nGear"].to_numpy(float))).astype(int),
         }
     )
+    for c in position:  # X, Y kept in FastF1 units (1/10 m)
+        out[c] = interp(sub[c].to_numpy(float))
     return out

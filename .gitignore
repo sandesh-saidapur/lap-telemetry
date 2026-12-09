@@ -3,3 +3,6 @@ data/
 __pycache__/
 .pytest_cache/
 *.pyc
+results/corners.csv
+results/lap_features.csv
+results/anomalous_laps.csv
