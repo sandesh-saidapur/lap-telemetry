@@ -5,7 +5,7 @@
 % the sampled speed profile agrees to within 1e-6 m/s.
 
 here = fileparts(mfilename('fullpath'));
-curv = readmatrix(fullfile(here, 'reference', 'curvature.csv'));
+curv = load(fullfile(here, 'reference', 'curvature.csv'));  % plain numeric file; works in MATLAB and Octave
 expected = jsondecode(fileread(fullfile(here, 'reference', 'expected.json')));
 
 theta = expected.theta(:)';

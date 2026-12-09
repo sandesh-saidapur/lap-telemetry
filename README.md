@@ -112,8 +112,11 @@ curves are noisy, so driver rankings from them are not robust.
 
 `matlab/lapsim_lap_time.m` ports the lap-sim core. `matlab/check_against_python.m`
 checks it against Python reference outputs with tolerance 1e-6 s on lap time
-and 1e-6 m/s on the speed profile. **Not run yet**: MATLAB is not installed on
-the machine this was built on. To check it, run:
+and 1e-6 m/s on the speed profile.
+
+**Result:** PASS under GNU Octave 11.3. Lap time differs from Python by
+1.5e-9 s, and the speed profile by 4e-8 m/s. **Not yet run in MATLAB** (MATLAB
+is not installed on the machine this was built on). To check it in MATLAB, run:
 
 ```bash
 .venv/bin/python scripts/export_lapsim_reference.py
