@@ -1,0 +1,7 @@
+fastf1==3.10.0
+numpy
+pandas
+pyarrow
+matplotlib
+scipy
+pytest
